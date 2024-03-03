@@ -1,5 +1,8 @@
 You can create your own Wheelsprung levels using the Tiled level editor.
-A template is provided here that contains all game objects for Wheelsprung, such as the player character, coins and the finish-trophy
+A template is provided here that contains all game objects for Wheelsprung, such as the player character, coins and the finish-trophy.
+
+[[images/editor_screenshot.png|alt=octocat]]
+
 
 ### Installation
 1. Download Tiled from https://thorbjorn.itch.io/tiled. The latest version is fine. (version 1.10 or later)
@@ -7,7 +10,11 @@ A template is provided here that contains all game objects for Wheelsprung, such
 3. Open The `wheelsprung_template.tiled-project` file.
 
 ### Usage
-Wheelsprung uses polygons to build levels
+Wheelsprung uses polygons to build levels.
+
+The following tools are supported to create terrain:
+1. Polygon (P)
+2. Rectangle (R)
 
 
 and open the provided template
