@@ -55,7 +55,7 @@ Note that the flip and rotation tools are not supported yet. The editor will sho
 For now, only Windows and Mac with Apple silicon are supprted. For Linux and Mac with Intel processors, contact me to see what we can do.
 
 1. Get the [Playdate SDK](https://play.date/dev/), which includes the Simulator, and install it.
-2. Get the latest version of Wheelsprung and unzip it.
+2. Get the latest version of [wheelsprung/pdx.zip](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung.pdx.zip) and unzip it.
 3. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
 4. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
 5. Back in Tiled, choose `File > Export as..` and save your level as a JSON map `.tmj` file in the `levels` folder you just found
