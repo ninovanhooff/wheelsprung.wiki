@@ -12,6 +12,8 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 ## Usage
 Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. These can be recognised by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
 
+> Tip: objects are shown in the color of the layer they belong to. These colors do not affect how the game is played. They can be useful to organise yor work and tell different objects apart.
+
 ### Add terrain
 The following tools are supported to create terrain:
 1. Polygon (P) 
@@ -20,6 +22,8 @@ The following tools are supported to create terrain:
 1. Rectangle (R)
    
     ![Rectangle tool icon](images/editor_rectangle.png)
+
+> Tip: Even tough Ellipses / circles are not supported in the game, you can use them as templates and trace them with the polygon tool to create sloping ramps etc. It might create a layer to hold these reference shapes and give them their own distinct color. 
 
 ### Add game objects
 First, select the game object you want to place in the `Tilesets` view. Then, click the `Insert Tile(T)` icon in the toolbar to place it. Only one player and finish-trophy can be placed in a level. If you place more, the last one you place will be used.
