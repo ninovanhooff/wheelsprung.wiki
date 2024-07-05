@@ -7,10 +7,11 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 1. Download Tiled from https://thorbjorn.itch.io/tiled. The latest version is fine. (version 1.10 or later)
 2. Get the Wheelsprung [project template](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fninovanhooff%2Fwheelsprung%2Ftree%2Fmain%2Fsupport%2Feditor) and unzip it somewhere
 3. Open The `wheelsprung_template.tiled-project` file.
-4. You see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, coin etc in the bottom-right corner of the editor.
+4. Open the `editor.wmj` file. If Tiled complains about an unrecognised file format, make sure you have opened the project (previous step).
+5. You should see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, coin etc in the bottom-right corner of the editor.
 
 ## Usage
-Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. These can be recognised by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
+Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. Object Layers can be recognised by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
 
 > Tip: objects are shown in the color of the layer they belong to. These colors do not affect how the game is played. They can be useful to organise yor work and tell different objects apart.
 
@@ -23,12 +24,26 @@ The following tools are supported to create terrain:
    
     ![Rectangle tool icon](images/editor_rectangle.png)
 
-> Tip: Even tough Ellipses / circles are not supported in the game, you can use them as templates and trace them with the polygon tool to create sloping ramps etc. It might create a layer to hold these reference shapes and give them their own distinct color. 
+> Tip: Even tough Ellipses are not supported in the game, you can use them as templates and trace them with the polygon tool to create sloping ramps etc. It might create a layer to hold these reference shapes and give them their own distinct color. 
 
 ### Add game objects
 First, select the game object you want to place in the `Tilesets` view. Then, click the `Insert Tile(T)` icon in the toolbar to place it. Only one player and finish-trophy can be placed in a level. If you place more, the last one you place will be used.
 
 > Tip: If you want to skip part of your level while testing, you can place an additional player character at your desired starting point. Just make sure to delete them before finishing your level.
+
+### Add dynamic objects
+Dynamic Objects are objects that are affected by gravity and can be moved around by the player.
+Some of the [game objects](#Add-game-objects) are dynamic objects and can be added in the regular way.
+
+To create your own Dynamic Objects, use the Rectangle or Ellipse tool to add a shape. Then, in the object properties pane, select `DynamicObject` as the value for the `Class` property.
+
+![Dynamic Objects](images/editor_dynamic_object.png)
+
+Under `Custom properties` You can adjust how the object behaves. Setting low friction is useful for slippery ,materials like ice. The weight (mass) of the object depends on it's size, but can be adjusted with the `massMultiplier` property. A value lower than 1 would suitable for objects made out of cardboard, while higher values could be suitable for steel.
+
+> Note: Adding dynamic objects has a strong impact on performance. Test your level on a playdate device to see how many objects you can add. Typically, this number is 5 or less.
+
+> Note: Only circles and rectangles are supported. Polygons are ignored, and Ellipses that have the `DynamicObject` class applied are converted to circles. 
 
 ### Modify objects
 The following icons can be used to modify objects
@@ -39,12 +54,15 @@ The following icons can be used to modify objects
 2. Edit Polygons (O)
   
     ![Edit polygon tool icon](images/editor_edit_polygons.png)
-3. Flip Player character (X)
+3. Flip Horizontal (X) and Vertical (Y)
   
-    ![Flip horizontal tool icon](images/editor_flip_horizontal.png)
+    ![Flip tool icons](images/editor_flip.png)
+
+### Aligning objects (snapping)
+Wheelsprung requires all objects and coordinates to be aligned to the nearest pixel. Furthermore, it can be useful to automatically align objects to the level grid. To turn this on, select one of the options in `View > Snapping`.
 
 ### Changing level size
-The area of the level that is visible in game can be visiualized by the `Grid`. Enable `View > Show Grid` to see it.
+The area of the level that is visible in game can be visualized by the `Grid`. Enable `View > Show Grid` to see it.
 
 To change the map size, use the menu option `Map > Resize map...`
 
@@ -53,10 +71,23 @@ To change the map size, use the menu option `Map > Resize map...`
 For additional help with using Tiled, head over to the [Tiled User Manual](https://doc.mapeditor.org/en/latest/manual/objects/#). But keep in mind that only Object layers and the tools mentioned here are supported.
 
 ### Unsupported tools
-Note that the flip and rotation tools are not supported yet. The editor will show their effect, but the game will ignore the flip and rotation. If you have a need for it, contact me. They should be easy to implement. The ellipse tool could be used to create circles in the future.
+Note that the flip and rotation tools are not supported yet for all object types. The editor will show their effect, but the game will ignore the flip and rotation. If you have a need for it, contact me. They should be easy to implement. The ellipse tool could be used to create circles in the future, but currently they are only supported for [Dynamic objects](#add-dynamic-objects).
+
+## Use a background image
+If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible and will only be used for collision detection.**
+
+1. In the layers panel on the right, add an image layer
+2. In the layer properties panel to the left
+
+![Set image](images/editor_set_image_to_layer.png)
+![Adding an image layer](images/editor_add_image_layer.png)
+
+After adding a background image, you can trace the "road surface" of your level with the Polygon tool (P). It is NOT necessary to close the polygon shape, just drawing a line is enough. To create a line, start drawing with the Polygon tool. To finish the shape as a line, press enter, or right-click. 
+
+> Tip: It is also possible to convert a polygon shape to a line. To do this, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines. 
 
 ## Play on Playdate Simulator
-For now, only Windows and Mac with Apple silicon are supprted. For Linux and Mac with Intel processors, contact me to see what we can do.
+At this moment, there is an issue that prevents Wheelsprung from working in the Windows simulator. Contact me if you want that issue resolved.
 
 1. Get the [Playdate SDK](https://play.date/dev/), which includes the Simulator, and install it.
 2. Get the latest version of [wheelsprung/pdx.zip](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung.pdx.zip) and unzip it.
