@@ -73,19 +73,6 @@ For additional help with using Tiled, head over to the [Tiled User Manual](https
 ### Unsupported tools
 Note that the flip and rotation tools are not supported yet for all object types. The editor will show their effect, but the game will ignore the flip and rotation. If you have a need for it, contact me. They should be easy to implement. The ellipse tool could be used to create circles in the future, but currently they are only supported for [Dynamic objects](#add-dynamic-objects).
 
-## Use a background image
-If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible and will only be used for collision detection.**
-
-1. In the layers panel on the right, add an image layer
-2. In the layer properties panel to the left
-
-![Set image](images/editor_set_image_to_layer.png)
-![Adding an image layer](images/editor_add_image_layer.png)
-
-After adding a background image, you can trace the "road surface" of your level with the Polygon tool (P). It is NOT necessary to close the polygon shape, just drawing a line is enough. To create a line, start drawing with the Polygon tool. To finish the shape as a line, press enter, or right-click. 
-
-> Tip: It is also possible to convert a polygon shape to a line. To do this, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines. 
-
 ## Play on Playdate Simulator
 At this moment, there is an issue that prevents Wheelsprung from working in the Windows simulator. Contact me if you want that issue resolved.
 
@@ -111,3 +98,16 @@ First, develop your level in the simulator as detailed above. Then, you can test
 3. Open the device's data folder on your computer using the `Device > Boot to Data Disk` menu option
 4. Your Playdate now shows up like a usb-storage device called `PLAYDATE`. Save your `.tmj` level file in the `Data > <wheelsprung> > levels` folder.
 5. "Eject" the storage medium from your computer, and your Playdate will restart. When you run Wheelsprung now, your level should be listed in the level selector screen.
+
+## Advanced: Use a background image
+If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible and will only be used for collision detection.**
+
+1. In the layers panel on the right, add an image layer
+2. In the layer properties panel to the left
+
+![Set image](images/editor_set_image_to_layer.png)
+![Adding an image layer](images/editor_add_image_layer.png)
+
+After adding a background image, you can trace the "road surface" of your level with the Polygon tool (P). It is NOT necessary to close the polygon shape, just drawing a line is enough. To create a line, start drawing with the Polygon tool. To finish the shape as a line, press enter, or right-click. 
+
+> Tip: It is also possible to convert a polygon shape to a line. To do this, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines. 
