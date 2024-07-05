@@ -39,7 +39,7 @@ To create your own Dynamic Objects, use the Rectangle or Ellipse tool to add a s
 
 ![Dynamic Objects](images/editor_dynamic_object.png)
 
-Under `Custom properties` You can adjust how the object behaves. Setting low friction is useful for slippery ,materials like ice. The weight (mass) of the object depends on it's size, but can be adjusted with the `massMultiplier` property. A value lower than 1 would suitable for objects made out of cardboard, while higher values could be suitable for steel.
+Under `Custom properties` You can adjust how the object behaves. Setting low friction is useful for slippery materials like ice. The weight (mass) of the object depends on its size, but can be adjusted with the `massMultiplier` property. A value lower than 1 would suitable for objects made out of cardboard, while higher values could be suitable for steel.
 
 > Note: Adding dynamic objects has a strong impact on performance. Test your level on a playdate device to see how many objects you can add. Typically, this number is 5 or less.
 
@@ -102,8 +102,11 @@ First, develop your level in the simulator as detailed above. Then, you can test
 ## Advanced: Use a background image
 If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible and will only be used for collision detection.**
 
+The image you use must have the same dimensions as the level and should not have transparent pixels. The pixel dimensions of the level can be found by placing your mouse cursor in the bottom-right corner oft he level and then looking in in the bottom-left corner of the editor. It looks like `(640, 450)` for a 640x450 pixel level.
+
 1. In the layers panel on the right, add an image layer
-2. In the layer properties panel to the left
+2. In the layer properties panel to the left, select your image
+3. The image you select must be available to the game in `pdi` format. You can save your pdi image in the `levels` folder inside Wheelsprung's' data folder. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 
 ![Adding an image layer](images/editor_image_layer.png)
 
