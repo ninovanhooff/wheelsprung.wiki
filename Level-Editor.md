@@ -58,10 +58,10 @@ The following icons can be used to modify objects
   
     ![Flip tool icons](images/editor_flip.png)
 
-### Aligning objects (snapping)
+### Align objects (snapping)
 Wheelsprung requires all objects and coordinates to be aligned to the nearest pixel. Furthermore, it can be useful to automatically align objects to the level grid. To turn this on, select one of the options in `View > Snapping`.
 
-### Changing level size
+### Change level size
 The area of the level that is visible in game can be visualized by the `Grid`. Enable `View > Show Grid` to see it.
 
 To change the map size, use the menu option `Map > Resize map...`
