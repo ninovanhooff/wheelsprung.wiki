@@ -105,8 +105,7 @@ If you want complete freedom of what your level looks like, it's possible to add
 1. In the layers panel on the right, add an image layer
 2. In the layer properties panel to the left
 
-![Set image](images/editor_set_image_to_layer.png)
-![Adding an image layer](images/editor_add_image_layer.png)
+![Adding an image layer](images/editor_image_layer.png)
 
 After adding a background image, you can trace the "road surface" of your level with the Polygon tool (P). It is NOT necessary to close the polygon shape, just drawing a line is enough. To create a line, start drawing with the Polygon tool. To finish the shape as a line, press enter, or right-click. 
 
