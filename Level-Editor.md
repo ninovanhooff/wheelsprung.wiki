@@ -100,16 +100,16 @@ First, develop your level in the simulator as detailed above. Then, you can test
 5. "Eject" the storage medium from your computer, and your Playdate will restart. When you run Wheelsprung now, your level should be listed in the level selector screen.
 
 ## Advanced: Use a background image
-If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible and will only be used for collision detection.**
+If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible in-game and will only be used for collision detection.**
 
-The image you use must have the same dimensions as the level and should not have transparent pixels. The pixel dimensions of the level can be found by placing your mouse cursor in the bottom-right corner oft he level and then looking in in the bottom-left corner of the editor. It looks like `(640, 450)` for a 640x450 pixel level.
+The image you use must have the same dimensions as the level and should not have transparent pixels. The workflow for creating levels using a background image is as follows:
 
-1. In the layers panel on the right, add an image layer
-2. In the layer properties panel to the left, select your image
-3. The image you select must be available to the game in `pdi` format. You can save your pdi image in the `levels` folder inside Wheelsprung's' data folder. See [Simulator](#play-on-playdate-simulator) to find the data folder.
+1. First, create a regular level with shapes as detailed above. Test it to make sure the level is completable and enjoyable.
+2. In Tiled, select `File > Export as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels.
+3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. See [Simulator](#play-on-playdate-simulator) to find the data folder.
+4. Back in Tiled, In the layers panel on the right, add an `Image Layer`
+5. In the layer properties panel to the left, select your .pdi image
 
 ![Adding an image layer](images/editor_image_layer.png)
 
-After adding a background image, you can trace the "road surface" of your level with the Polygon tool (P). It is NOT necessary to close the polygon shape, just drawing a line is enough. To create a line, start drawing with the Polygon tool. To finish the shape as a line, press enter, or right-click. 
-
-> Tip: It is also possible to convert a polygon shape to a line. To do this, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines. 
+> Performance tip: For collision detection, shapes are not required; a line is enough. After adding a background image, you can keep the "road surface" of your level while removing the parts of the shape that the player will never touch. To convert a polygon shape to a line, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines. 
