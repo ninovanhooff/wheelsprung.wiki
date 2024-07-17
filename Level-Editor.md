@@ -80,13 +80,15 @@ At this moment, there is an issue that prevents Wheelsprung from working in the 
 2. Get the latest version of [wheelsprung/pdx.zip](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung.pdx.zip) and unzip it.
 3. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
 4. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
-5. Back in Tiled, choose `File > Export as..` and save your level as a JSON map `.tmj` file in the `levels` folder you just found
+5. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung map `.wmj` file in the `levels` folder you just found
 6. In the simulator, re-open `wheelsprung.pdx` using the restart icon or `cmd/ctrl-R`. Your level should now be listed and playable.
 
-For quick development, you can make your changes in Tiled and use the option `File > Export`. When you restart wheelsprung in the simulator (`cmd/ctrl-R`), the level should be updated.
+For quick development, you can make your changes in Tiled and use the option `File > Save`. When you restart wheelsprung in the simulator (`cmd/ctrl-R`), the level should be updated.
 
 > Tip: The in-game menu option "restart level" does not reload the changes to the level. For that, you will have to go back to the level select screen and then open the level again.
 A quicker way is to restart the game entirely with `cmd/ctrl-R`
+
+> Note: Always use save instead of Export. Some Wheelsprung-specific modifications are only appplied when saving.
 
 ## Play on a Playdate device
 First, develop your level in the simulator as detailed above. Then, you can test it on a real device.
@@ -96,7 +98,7 @@ First, develop your level in the simulator as detailed above. Then, you can test
     ![Device indicator icon](images/device_indicator.png)
 2. Install Wheelsprung to the device if you haven't already, using the `Device > Upload Game to Device (cmd/ctrl-U)` menu option. This should create the data folder
 3. Open the device's data folder on your computer using the `Device > Boot to Data Disk` menu option
-4. Your Playdate now shows up like a usb-storage device called `PLAYDATE`. Save your `.tmj` level file in the `Data > <wheelsprung> > levels` folder.
+4. Your Playdate now shows up like a usb-storage device called `PLAYDATE`. Save your `.wmj` level file in the `Data > <wheelsprung> > levels` folder.
 5. "Eject" the storage medium from your computer, and your Playdate will restart. When you run Wheelsprung now, your level should be listed in the level selector screen.
 
 ## Advanced: Use a background image
@@ -105,7 +107,7 @@ If you want complete freedom of what your level looks like, it's possible to add
 The image you use must have the same dimensions as the level and should not have transparent pixels. The workflow for creating levels using a background image is as follows:
 
 1. First, create a regular level with shapes as detailed above. Test it to make sure the level is completable and enjoyable.
-2. In Tiled, select `File > Export as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels.
+2. In Tiled, select `File > Save as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels.
 3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 4. Back in Tiled, In the layers panel on the right, add an `Image Layer`
 5. In the layer properties panel to the left, select your .pdi image
