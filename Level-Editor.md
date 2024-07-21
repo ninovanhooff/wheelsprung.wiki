@@ -11,9 +11,9 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 5. You should see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, coin etc in the bottom-right corner of the editor.
 
 ## Usage
-Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. Object Layers can be recognised by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
+Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. Object Layers can be recognized by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
 
-> Tip: objects are shown in the color of the layer they belong to. These colors do not affect how the game is played. They can be useful to organise yor work and tell different objects apart.
+> Tip: objects are shown in the color of the layer they belong to. These colors do not affect how the game is played. They can be useful to organize yor work and tell different objects apart.
 
 ### Add terrain
 The following tools are supported to create terrain:
@@ -87,7 +87,7 @@ For quick development, you can make your changes in Tiled and use the option `Fi
 > Tip: The in-game menu option "restart level" does not reload the changes to the level. For that, you will have to go back to the level select screen and then open the level again.
 A quicker way is to restart the game entirely with `cmd/ctrl-R`
 
-> Note: Always use save instead of Export. Some Wheelsprung-specific modifications are only appplied when saving.
+> Note: Always use save instead of Export. Some Wheelsprung-specific modifications are only applied when saving.
 
 ## Play on a Playdate device
 First, develop your level in the simulator as detailed above. Then, you can test it on a real device.
@@ -103,13 +103,14 @@ First, develop your level in the simulator as detailed above. Then, you can test
 ## Advanced: Use a background image
 If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible in-game and will only be used for collision detection.**
 
-The image you use must have the same dimensions as the level and should not have transparent pixels. The workflow for creating levels using a background image is as follows:
+The image you use must have the same dimensions as the level and should not have transparent pixels. The image must be available in `png` format (for use in the editor) and `pdi` format (for use in the game). The workflow for creating levels using a background image is as follows:
+
 
 1. First, create a regular level with shapes as detailed above. Test it to make sure the level is completable and enjoyable.
-2. In Tiled, select `File > Save as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels.
+2. In Tiled, select `File > Save as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels. Save it as `.png`
 3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 4. Back in Tiled, In the layers panel on the right, add an `Image Layer`
-5. In the layer properties panel to the left, select your .pdi image
+5. In the layer properties panel to the left, select your `.pdi` image
 
 ![Adding an image layer](images/editor_image_layer.png)
 
