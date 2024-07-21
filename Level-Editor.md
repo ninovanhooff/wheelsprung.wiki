@@ -74,7 +74,6 @@ For additional help with using Tiled, head over to the [Tiled User Manual](https
 Note that the flip and rotation tools are not supported yet for all object types. The editor will show their effect, but the game will ignore the flip and rotation. If you have a need for it, contact me. They should be easy to implement. The ellipse tool could be used to create circles in the future, but currently they are only supported for [Dynamic objects](#add-dynamic-objects).
 
 ## Play on Playdate Simulator
-At this moment, there is an issue that prevents Wheelsprung from working in the Windows simulator. Contact me if you want that issue resolved.
 
 1. Get the [Playdate SDK](https://play.date/dev/), which includes the Simulator, and install it.
 2. Get the latest version of [wheelsprung/pdx.zip](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung.pdx.zip) and unzip it.
