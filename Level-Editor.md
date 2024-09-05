@@ -108,9 +108,10 @@ The image you use must have the same dimensions as the level and should not have
 
 1. First, create a regular level with shapes as detailed above. Test it to make sure the level is completable and enjoyable.
 2. In Tiled, select `File > Save as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels. Save it as `.png`
-3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. See [Simulator](#play-on-playdate-simulator) to find the data folder.
+3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. This is the same folder as where you `.wmj` level file should be located. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 4. Back in Tiled, In the layers panel on the right, add an `Image Layer`
-5. In the layer properties panel to the left, select your `.pdi` image
+5. In the layer properties panel to the left, select your `.png` image
+6. When you save your level as .wmj and restart the simulator, your level should now be playable with background image.
 
 ![Adding an image layer](images/editor_image_layer.png)
 
