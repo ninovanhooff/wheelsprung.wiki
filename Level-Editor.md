@@ -108,11 +108,53 @@ The image you use must have the same dimensions as the level and should not have
 
 1. First, create a regular level with shapes as detailed above. Test it to make sure the level is completable and enjoyable.
 2. In Tiled, select `File > Save as Image`.This image can be used as a template in your drawing program of choice. Remember that this image should not have any transparent pixels. Save it as `.png`
-3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. This is the same folder as where you `.wmj` level file should be located. See [Simulator](#play-on-playdate-simulator) to find the data folder.
+3. Convert your image into Playdate image format (.pdi) and save it in the `levels` folder inside Wheelsprung's data folder. This is the same folder as where your `.wmj` level file should be located. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 4. Back in Tiled, In the layers panel on the right, add an `Image Layer`
 5. In the layer properties panel to the left, select your `.png` image
 6. When you save your level as .wmj and restart the simulator, your level should now be playable with background image.
 
 ![Adding an image layer](images/editor_image_layer.png)
 
-> Performance tip: For collision detection, shapes are not required; a line is enough. After adding a background image, you can keep the "road surface" of your level while removing the parts of the shape that the player will never touch. To convert a polygon shape to a line, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines. 
+> Performance tip: For collision detection, shapes are not required; a line is enough. After adding a background image, you can keep the "road surface" of your level while removing the parts of the shape that the player will never touch. To convert a polygon shape to a line, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines.
+
+## Advanced: Add Animations
+
+Adding animations works in much the same way as adding images. Please read [the above](#advanced-use-a-background-image) first. Both still images and animations are added using a Image Layer.
+
+Animations require Playdate SDK 2.5.0. Please make sure you have the latest version of the Playdate SDK installed.
+
+### Preparing Assets
+The animation you use must be available in the Playdate Image Table format (`.pdt`). Read more about the format [in the Playdate documentation](https://sdk.play.date/2.5.0/Inside%20Playdate.html#C-graphics.imagetable). We support both "sequential"(`-table-<sequenceNumber>`) and "matrix"(`-table-<w>-<h>`) pdt files.
+
+Apart from the `.pdt` file, the first frame of the animation should be available `.png` format, for display in the editor. **This file _must_ have a file name ending in `-table-1.png`, even when you use the matrix pdt format.** This is what Wheelsprung uses to differentiate between still images and animations.
+
+Transparency is supported in animations, at the cost of performance and file size. 
+Animations without transparency are preferred.
+
+### Usage
+
+Animations are displayed in front of background images and behind all other objects in the level, including the player.
+
+1. Convert your animation into Playdate table format (.pdt) and save it in the `levels` folder inside Wheelsprung's data folder. This is the same folder as where your `.wmj` level file should be located. See [Simulator](#play-on-playdate-simulator) to find the data folder.
+1. In Tiled, In the layers panel on the right, add an `Image Layer`
+1. In the layer properties panel to the left, select the `.png` image representing the first frame of the animation.
+2. Move the layer to the desired position with the Offset Layer (M) tool.
+   
+   ![Offset layer tool](images/editor_offset_layer.png)
+3. When you save your level as .wmj and restart the simulator, the first frame of the animation is shown in the level. The animation starts playing when the level is started. The animation will loop indefinitely.
+
+### Control animation parameters
+
+By default, animations start at the first frame and are played back at 25 fps (half the framerate of the game).
+
+To change this, make sure the layer containing your animation has the `AnimationLayer` class applied. At the bottom of the properties panel, extra properties will be added to the `Custom Properties` section.
+
+![Animation Layer properties](images/editor_animation_layer.png)
+
+1. **startFrame** (default: 1)
+   The initially displayed frame of the animation. Both 0 and 1 can be used for the first frame, 2 means the second frame and so forth. Use -1 to let the game choose a random startFrame whenever the level is reloaded. This can make your animation look more organic. Consider grass waving in the wind. If all patches of grass are perfectly in sync, it won't look natural
+2. **frameRepeat** (default: 2)
+   How many times a frame is repeated before the animation moves onto the next frame.
+   You can also look at this as the inverse of the framerate. The game runs at 50 fps. A value of 1
+   effectively means 50 fps, 2 means 50/2 = 25 fps, 3 means 50/3 = 16.67 fps etc.<br/>
+   A value of 0 means no animation. This can be used to efficiently store a set of still images and pick one of them to display permanently. When used in combination with `startFrame = -1`, this can be used to pick a random flower from an animation containing several flowers, for example.
