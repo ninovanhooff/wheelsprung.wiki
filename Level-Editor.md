@@ -119,14 +119,14 @@ The image you use must have the same dimensions as the level and should not have
 
 ## Advanced: Add Animations
 
-Adding animations works in much the same way as adding images. Please read [the above](#advanced-use-a-background-image) first. Both still images and animations are added using a Image Layer.
+Adding animations works in much the same way as adding images. Please read [the above](#advanced-use-a-background-image) first. Both still images and animations are added using an Image Layer.
 
 Animations require Playdate SDK 2.5.0. Please make sure you have the latest version of the Playdate SDK installed.
 
 ### Preparing Assets
 The animation you use must be available in the Playdate Image Table format (`.pdt`). Read more about the format [in the Playdate documentation](https://sdk.play.date/2.5.0/Inside%20Playdate.html#C-graphics.imagetable). We support both "sequential"(`-table-<sequenceNumber>`) and "matrix"(`-table-<w>-<h>`) pdt files.
 
-Apart from the `.pdt` file, the first frame of the animation should be available `.png` format, for display in the editor. **This file _must_ have a file name ending in `-table-1.png`, even when you use the matrix pdt format.** This is what Wheelsprung uses to differentiate between still images and animations.
+You should also export The first frame of the animation as a `.png` image, for display in the editor. **This file _must_ have a file name ending in `-table-1.png`, even when you use the matrix pdt format.** This is what Wheelsprung uses to differentiate between still images and animations.
 
 Transparency is supported in animations, at the cost of performance and file size. 
 Animations without transparency are preferred.
@@ -137,7 +137,7 @@ Animations are displayed in front of background images and behind all other obje
 
 1. Convert your animation into Playdate table format (.pdt) and save it in the `levels` folder inside Wheelsprung's data folder. This is the same folder as where your `.wmj` level file should be located. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 1. In Tiled, In the layers panel on the right, add an `Image Layer`
-1. In the layer properties panel to the left, select the `.png` image representing the first frame of the animation.
+1. In the layer properties panel to the left, select the `.png` image representing the first frame of the animation. Remember that the image name must end in `-table-1.png` to be recognized as an animation.
 2. Move the layer to the desired position with the Offset Layer (M) tool.
    
    ![Offset layer tool](images/editor_offset_layer.png)
@@ -152,7 +152,7 @@ To change this, make sure the layer containing your animation has the `Animation
 ![Animation Layer properties](images/editor_animation_layer.png)
 
 1. **startFrame** (default: 1)
-   The initially displayed frame of the animation. Both 0 and 1 can be used for the first frame, 2 means the second frame and so forth. Use -1 to let the game choose a random startFrame whenever the level is reloaded. This can make your animation look more organic. Consider grass waving in the wind. If all patches of grass are perfectly in sync, it won't look natural
+   The initially displayed frame of the animation. Both 0 and 1 can be used for the first frame, 2 means the second frame and so forth. Use -1 to let the game choose a random startFrame whenever the level is reloaded. This can make your animation look more organic. Consider grass waving in the wind. If all patches of grass are perfectly in sync, it won't look natural.
 2. **frameRepeat** (default: 2)
    How many times a frame is repeated before the animation moves onto the next frame.
    You can also look at this as the inverse of the framerate. The game runs at 50 fps. A value of 1
