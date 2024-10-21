@@ -117,6 +117,19 @@ The image you use must have the same dimensions as the level and should not have
 
 > Performance tip: For collision detection, shapes are not required; a line is enough. After adding a background image, you can keep the "road surface" of your level while removing the parts of the shape that the player will never touch. To convert a polygon shape to a line, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines.
 
+## Advanced Add optional hints
+It is possible to provide an alternative background image to be used for when players get stuck and require some help.
+This background image replaces the regular background image when players select "Show hints" from the Game Over screen.
+
+The hints image should be based on the regular background image, but with some hints (arrows, text, ...) painted over it.
+
+1. Before creating a hints image, first make sure you have a [regular background image](#advanced-use-a-background-image)
+2. Create your hints image as a png, and convert it to pdi. Save the pdi image to the `levels` folder
+3. Add an image layer, and give it the class `HintsBackgroundLayer`
+4. Change the layer order to be avove the background image layer
+5. Set the `image` property of the image layer to your hint `.png` image
+6. You should now have both a background image layer and hints layer.
+
 ## Advanced: Add Animations
 
 Adding animations works in much the same way as adding images. Please read [the above](#advanced-use-a-background-image) first. Both still images and animations are added using an Image Layer.
