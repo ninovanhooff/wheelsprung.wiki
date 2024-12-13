@@ -103,7 +103,13 @@ First, develop your level in the simulator as detailed above. Then, you can test
 ## Advanced: Use a background image
 If you want complete freedom of what your level looks like, it's possible to add a background image. **When adding a background image, all shapes will become invisible in-game and will only be used for collision detection.**
 
-The image you use must have the same dimensions as the level and should not have transparent pixels. The image must be available in `png` format (for use in the editor) and `pdi` format (for use in the game). The workflow for creating levels using a background image is as follows:
+The image you use must have the same dimensions as the level and should not have transparent pixels. The image must be available in `png` format (for use in the editor) and `pdi` format (for use in the game). 
+
+To convert your `png` images to `pdi`, look in the `tools` folder inside of the editor folder.
+- Windows: Place `convert_assets.bat` in the same folder as the image you want to convert and double-click it.
+- Mac: Use the `Playdate Asset Converter` app
+
+The workflow for creating levels using a background image is as follows:
 
 
 1. First, create a regular level with shapes as detailed above. Test it to make sure the level is completable and enjoyable.
@@ -126,7 +132,7 @@ The hints image should be based on the regular background image, but with some h
 1. Before creating a hints image, first make sure you have a [regular background image](#advanced-use-a-background-image)
 2. Create your hints image as a png, and convert it to pdi. Save the pdi image to the `levels` folder
 3. Add an image layer, and give it the class `HintsBackgroundLayer`
-4. Change the layer order to be avove the background image layer
+4. Change the layer order to be above the background image layer
 5. Set the `image` property of the image layer to your hint `.png` image
 6. You should now have both a background image layer and hints layer.
 
@@ -134,10 +140,10 @@ The hints image should be based on the regular background image, but with some h
 
 Adding animations works in much the same way as adding images. Please read [the above](#advanced-use-a-background-image) first. Both still images and animations are added using an Image Layer.
 
-Animations require Playdate SDK 2.5.0. Please make sure you have the latest version of the Playdate SDK installed.
-
 ### Preparing Assets
 The animation you use must be available in the Playdate Image Table format (`.pdt`). Read more about the format [in the Playdate documentation](https://sdk.play.date/2.5.0/Inside%20Playdate.html#C-graphics.imagetable). We support both "sequential"(`-table-<sequenceNumber>`) and "matrix"(`-table-<w>-<h>`) pdt files.
+
+To convert png table format files to `.pdt`, use the same conversion tools as for [images](#advanced-use-a-background-image).
 
 You should also export The first frame of the animation as a `.png` image, for display in the editor. **This file _must_ have a file name ending in `-table-1.png`, even when you use the matrix pdt format.** This is what Wheelsprung uses to differentiate between still images and animations.
 
