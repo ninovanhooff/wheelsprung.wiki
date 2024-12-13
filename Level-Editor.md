@@ -11,7 +11,7 @@ A template is provided here that contains all game objects for Wheelsprung. For 
    ![Extensions Permission banner](images/extensions-permission-banner.png)
 
 4. Open the `sample_level.wmj` file. If Tiled complains about an unrecognized file format, make sure you have enabled extensions (previous step).
-5. You should see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, coin etc in the bottom-right corner of the editor.
+5. You should see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, peanut etc in the bottom-right corner of the editor.
 
 ## Usage
 Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. Object Layers can be recognized by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
