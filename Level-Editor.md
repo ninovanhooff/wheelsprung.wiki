@@ -6,8 +6,11 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 ## Installation
 1. Download Tiled from https://thorbjorn.itch.io/tiled. The latest version is fine. (version 1.10 or later)
 2. Get the Wheelsprung [project template](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fninovanhooff%2Fwheelsprung%2Ftree%2Fmain%2Feditor&filename=wheelsprung-level-editor) and unzip it somewhere
-3. Open The `wheelsprung_template.tiled-project` file.
-4. Open the `sample_level.wmj` file. If Tiled complains about an unrecognized file format, make sure you have opened the project (previous step).
+3. Open The `wheelsprung_template.tiled-project` file. Make sure you enable Extensions. This will allow you to save levels in the `wmj` Wheelsprung level format.
+   
+   ![Extensions Permission banner](images/extensions-permission-banner.png)
+
+4. Open the `sample_level.wmj` file. If Tiled complains about an unrecognized file format, make sure you have enabled extensions (previous step).
 5. You should see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, coin etc in the bottom-right corner of the editor.
 
 ## Usage
