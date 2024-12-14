@@ -128,6 +128,10 @@ The workflow for creating levels using a background image is as follows:
 
 > Performance tip: For collision detection, shapes are not required; a line is enough. After adding a background image, you can keep the "road surface" of your level while removing the parts of the shape that the player will never touch. To convert a polygon shape to a line, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines.
 
+To help you get started with drawing your background image, we have added a folder called `asset-packs` to the editor folder, where you will find objects and characters that were used to illustrate the official levels, liket he ones below:
+
+![Asset pack image sample](images/asset_pack_sample.png)
+
 ## Advanced: Add optional hints
 It is possible to provide an alternative background image to be used for when players get stuck and require some help.
 This background image replaces the regular background image when players select "Show hints" from the Game Over screen.
