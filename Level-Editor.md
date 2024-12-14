@@ -4,7 +4,11 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 ![Editor screenshot](images/editor_screenshot.png)
 
 ## Installation
-1. Download Tiled from https://thorbjorn.itch.io/tiled. The latest version is fine. (version 1.11 or later)
+1. Download the Tiled level editor for
+   - [Windows 10+](https://github.com/mapeditor/tiled/releases/download/v1.11.0/Tiled-1.11.0_Windows-10+_x86_64.msi)
+   - [Mac OS 11+](https://github.com/mapeditor/tiled/releases/download/v1.11.0/Tiled-1.11.0_macOS-11+.zip)
+   - Or visit [Itch.io](https://thorbjorn.itch.io/tiled) for older OS versions or to donate to the project ❤️
+
 2. Get the [Wheelsprung Editor Package](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip) and unzip it somewhere. 
 3. Inside the `editor` folder, open the `wheelsprung_template.tiled-project` file. Make sure you enable Extensions. This will allow you to save levels in the `wmj` Wheelsprung level format.
    
