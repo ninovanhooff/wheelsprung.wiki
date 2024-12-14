@@ -5,8 +5,8 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 
 ## Installation
 1. Download Tiled from https://thorbjorn.itch.io/tiled. The latest version is fine. (version 1.11 or later)
-2. Get the Wheelsprung [project template](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fninovanhooff%2Fwheelsprung%2Ftree%2Fmain%2Feditor&filename=wheelsprung-level-editor) and unzip it somewhere
-3. Open The `wheelsprung_template.tiled-project` file. Make sure you enable Extensions. This will allow you to save levels in the `wmj` Wheelsprung level format.
+2. Get the [Wheelsprung Editor Package](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip) and unzip it somewhere. 
+3. Inside the `editor` folder, open the `wheelsprung_template.tiled-project` file. Make sure you enable Extensions. This will allow you to save levels in the `wmj` Wheelsprung level format.
    
    ![Extensions Permission banner](images/extensions-permission-banner.png)
 
@@ -78,11 +78,10 @@ For additional help with using Tiled, head over to the [Tiled User Manual](https
 ## Play on Playdate Simulator
 
 1. Get the [Playdate SDK](https://play.date/dev/), which includes the Simulator, and install it.
-2. Get the latest version of [wheelsprung/pdx.zip](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung.pdx.zip) and unzip it. TODO change
-3. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
-4. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
-5. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung map `.wmj` file in the `levels` folder you just found.
-6. In the simulator, re-open `wheelsprung.pdx` using the restart icon or `cmd/ctrl-R`. Your level should now be listed and playable.
+2. The [Wheelsprung Editor Package](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip) you downloaded earlier also contains a version of the game that can run in the simulator. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
+3. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
+4. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung map `.wmj` file in the `levels` folder you just found.
+5. In the simulator, re-open `wheelsprung.pdx` using the restart icon or `cmd/ctrl-R`. Your level should now be listed and playable.
 
 For quick development, you can make your changes in Tiled and use the option `File > Save`. When you restart wheelsprung in the simulator (`cmd/ctrl-R`), the level should be updated.
 
