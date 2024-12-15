@@ -17,6 +17,8 @@ A template is provided here that contains all game objects for Wheelsprung. For 
 4. Open the `sample_level.wmj` file. If Tiled complains about an unrecognized file format, make sure you have enabled extensions (previous step).
 5. You should see something similar to the screenshot at the top of this page. Make sure the menu option `View > Views and Toolbars > Tilesets` is enabled. It should show the player character, peanut etc in the bottom-right corner of the editor.
 
+> Note: The sample level is a good starting point that has a bunch of properties pre-set. Use it as a starting point for your own level instead of creating a new level from scratch. Use `File > Save As` to create a copy of the sample level.
+
 ## Usage
 Wheelsprung uses polygons to build levels. These can only be added to `Object Layers`. Object Layers can be recognized by the purple icon in the `Layers` View in the top-right. If the layers View is not showing, enable the menu option `View > Views and Toolbars > Layers`
 
@@ -85,11 +87,11 @@ For additional help with using Tiled, head over to the [Tiled User Manual](https
 2. The [Wheelsprung Editor Package](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip) you downloaded earlier also contains a version of the game that can run in the simulator. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
 3. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
 4. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung map `.wmj` file in the `levels` folder you just found.
+   
+   > Note: Always use Save or Save As instead of Export. Some Wheelsprung-specific modifications are only applied when saving, not when exporting.
 5. In the simulator, re-open `wheelsprung.pdx` using the restart icon or `cmd/ctrl-R`. Your level should now be listed and playable.
 
 For quick development, you can make your changes in Tiled and use the option `File > Save`. When you restart wheelsprung in the simulator (`cmd/ctrl-R`), the level should be updated.
-
-> Note: Always use Save instead of Export. Some Wheelsprung-specific modifications are only applied when saving.
 
 > Tip: The in-game menu option "restart level" does not reload the changes to the level. For that, you will have to go back to the level select screen and then open the level again.
 A quicker way is to restart the game entirely with `cmd/ctrl-R`
@@ -128,7 +130,7 @@ The workflow for creating levels using a background image is as follows:
 
 > Performance tip: For collision detection, shapes are not required; a line is enough. After adding a background image, you can keep the "road surface" of your level while removing the parts of the shape that the player will never touch. To convert a polygon shape to a line, use the Edit Polygon tool (O) and right-click on a line segment. Select `Delete segment` to break up the shape in two lines.
 
-To help you get started with drawing your background image, we have added a folder called `asset-packs` to the editor folder, where you will find objects and characters that were used to illustrate the official levels, liket he ones below:
+To help you get started with drawing your background image, we have added a folder called `asset-packs` to the editor folder, where you will find objects and characters that were used to illustrate the official levels, like the ones below:
 
 ![Asset pack image sample](images/asset_pack_sample.png)
 
