@@ -79,7 +79,7 @@ To change the map size, use the menu option `Map > Resize map...`
 Note that the flip and rotation tools are not supported yet for all object types. The editor will show their effect, but the game will ignore the flip and rotation. If you have a need for it, contact me. They should be easy to implement. The ellipse tool could be used to create circles in the future, but currently they are only supported for [Dynamic objects](#add-dynamic-objects).
 
 ### Using Tiled
-For additional help with using Tiled, head over to the [Tiled User Manual](https://doc.mapeditor.org/en/latest/manual/objects/#). But keep in mind that only Object layers and the tools mentioned here are supported.
+For additional help with using Tiled, head over to the [Tiled User Manual](https://doc.mapeditor.org/en/stable/manual/objects/). But keep in mind that only Object layers and the tools mentioned here are supported.
 
 ## Play on Playdate Simulator
 
