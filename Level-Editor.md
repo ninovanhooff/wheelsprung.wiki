@@ -84,7 +84,7 @@ For additional help with using Tiled, head over to the [Tiled User Manual](https
 ## Play on Playdate Simulator
 
 1. Get the [Playdate SDK](https://play.date/dev/), which includes the Simulator, and install it.
-2. The [Wheelsprung Editor Package](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip) you downloaded earlier also contains a version of the game that can run in the simulator. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
+2. The [Wheelsprung Editor Package][1] you downloaded earlier also contains a version of the game that can run in the simulator. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
 3. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
 4. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung `.wmj` file in the `levels` folder you just found.
    
@@ -191,3 +191,5 @@ To change this, make sure the layer containing your animation has the `Animation
 
 ### Send me your levels!
 Did you make a fun level? I'd love to try it. Reach out to me (Nino) in the Playdate Squad Discord, or send an email to wheelsprung [at] gmail.com
+
+[1]: https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_nolevels.zip
