@@ -188,3 +188,6 @@ To change this, make sure the layer containing your animation has the `Animation
    You can also look at this as the inverse of the framerate. The game runs at 50 fps. A value of 1
    effectively means 50 fps, 2 means 50/2 = 25 fps, 3 means 50/3 = 16.67 fps etc.<br/>
    A value of 0 means no animation. This can be used to efficiently store a set of still images and pick one of them to display permanently. When used in combination with `startFrame = -1`, this can be used to pick a random flower from an animation containing several flowers, for example.
+
+### Send me your levels!
+Did you make a fun level? I'd love to try it. Reach out to me (Nino) in the Playdate Squad Discord, or send an email to wheels
