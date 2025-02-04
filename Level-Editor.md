@@ -86,7 +86,7 @@ For additional help with using Tiled, head over to the [Tiled User Manual](https
 1. Get the [Playdate SDK](https://play.date/dev/), which includes the Simulator, and install it.
 2. The [Wheelsprung Editor Package](https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip) you downloaded earlier also contains a version of the game that can run in the simulator. Open the wheelsprung.pdx in simulator. This will create the user data folder where you can place your level files
 3. Locate the data folder by pressing `cmd/ctrl-B` in the simulator, or use the menu option. Inside it, look for a folder that has wheelsprung in the name, like `com.ninovanhooff.wheelsprung`. It should have a `levels` folder inside it, which may be empty.
-4. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung map `.wmj` file in the `levels` folder you just found.
+4. Back in Tiled, choose `File > Save as..` and save your level as a Wheelsprung `.wmj` file in the `levels` folder you just found.
    
    > Note: Always use Save or Save As instead of Export. Some Wheelsprung-specific modifications are only applied when saving, not when exporting.
 5. In the simulator, re-open `wheelsprung.pdx` using the restart icon or `cmd/ctrl-R`. Your level should now be listed and playable.
@@ -167,7 +167,7 @@ Animations are displayed in front of background images and behind all other obje
 
 1. Convert your animation into Playdate table format (.pdt) and save it in the `levels` folder inside Wheelsprung's data folder. This is the same folder as where your `.wmj` level file should be located. See [Simulator](#play-on-playdate-simulator) to find the data folder.
 1. In Tiled, In the layers panel on the right, add an `Image Layer`
-1. In the layer properties panel to the left, select the `.png` image representing the first frame of the animation. Remember that the image name must end in `-table-1.png` to be recognized as an animation.
+1. In the layer properties panel to the left, select the `.png` image representing the first frame of the animation. Remember that the image name must end in `-table-1.png` to be recognized as an animation. Note this image should not be stored in the `levels` folder, as it is only used by the editor.
 2. Move the layer to the desired position with the Offset Layer (M) tool.
    
    ![Offset layer tool](images/editor_offset_layer.png)
