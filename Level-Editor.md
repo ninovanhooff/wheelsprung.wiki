@@ -192,4 +192,4 @@ To change this, make sure the layer containing your animation has the `Animation
 ### Send me your levels!
 Did you make a fun level? I'd love to try it. Reach out to me (Nino) in the Playdate Squad Discord, or send an email to wheelsprung [at] gmail.com
 
-[1]: https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_nolevels.zip
+[1]: https://github.com/ninovanhooff/wheelsprung/releases/latest/download/wheelsprung_editor.zip
